@@ -28,7 +28,7 @@ Portfolio and write-ups: **[teminife.com](https://teminife.com)**
 
 ## Working set
 
-TypeScript with Effect, NestJS, Scala (ZIO, Cats Effect), Postgres, Kafka, DynamoDB, AWS CDK. Rust and Go outside production.
+TypeScript with Effect, NestJS, Scala (ZIO, Cats Effect), Postgres, Kafka, DynamoDB, AWS CDK, Rust, Go.
 
 ## Experience
 
