@@ -1,34 +1,42 @@
-## Tech Stack
+# Teminife Obafemi
 
-### Programming Languages
-![Scala](https://img.shields.io/badge/scala-%23DD0031.svg?style=for-the-badge&logo=scala&logoColor=white) ![JS](https://img.shields.io/badge/javascript-%23FF9900.svg?style=for-the-badge&logo=javascript&logoColor=white) ![TS](https://img.shields.io/badge/typescript-%2300599C.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/java-%2300599C.svg?style=for-the-badge&logo=oracle&logoColor=red) ![Dart](https://img.shields.io/badge/dart-%2300599C.svg?style=for-the-badge&logo=dart&logoColor=black) ![Rust](https://img.shields.io/badge/rust-e74f35?style=for-the-badge&logo=rust&logoColor=D0C3D5) ![Solidity](https://img.shields.io/badge/solidity-%23430098?style=for-the-badge&logo=solidity&logoColor=blue)
+Backend engineer in Nairobi. I build backends and keep them running.
 
-### Scala Libraries
+Founding and only backend engineer at JobStash since 2023. At Inverter Network I owned the transaction path for iTRY, a tokenized fund: the design, the alarms and the runbooks.
 
-Play Framework • Akka HTTP • Akka Actors • http4s • ZIO • ZIO (HTTP, Kafka, Zparkio, Logging, Metrics, Query) • Circe • Monocle • Slick • Quill • Scalatest • ScalaCheck • specs2
+Portfolio and write-ups: **[teminife.com](https://teminife.com)**
 
-### Cloud Platforms
+## Results
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=php&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%234285F4.svg?style=for-the-badge&logo=digitalocean&logoColor=white) ![Linode](https://img.shields.io/badge/Linode-%2302A73F.svg?style=for-the-badge&logo=linode&logoColor=white) 
+- Failed orders on iTRY fell 90% after I rebuilt transaction sequencing around reserved nonces. ([write-up](https://teminife.com/work/not-yet-or-never/))
+- The JobStash backend-for-frontend has held a 99.9% SLA across 250 endpoints at 150,000 monthly users, with four frontends built on it. ([write-up](https://teminife.com/work/four-frontends-one-backend/))
+- The JobStash research crawler, an LLM browser agent on Stagehand, handles 500 targets a day at about 80% accuracy. ([write-up](https://teminife.com/work/reading-any-company-website/))
+- 20,000 tags folded into one vocabulary at JobStash; search relevance rose about 70%.
+- iTRY's emergency kill-switch, one control that halts trading mid-incident, shipped end to end in a day. ([write-up](https://teminife.com/work/one-switch/))
 
-### Containerization/Deployment
+## Projects
 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+| Project | What it is | Status |
+|---|---|---|
+| [tally](https://github.com/AndySakov/tally) | Rust. A crash-safe, log-structured key-value store, written from scratch. A write returns only after its checksummed record is fsynced. | Milestone 2 of 4 |
+| [Magpie](https://github.com/AndySakov/magpie) | TypeScript and Effect. Recommendations for movies, TV, anime and books. Effect 4 API and React PWA on one Cloudflare Worker, Postgres with pgvector. | Live, invite-only |
+| [METIS](https://github.com/AndySakov/metis) | TypeScript and Effect. A single-user AI copilot. Memory carries provenance, and a policy engine sits in the execution path. | 8 of 17 capabilities |
+| [OmniMarket](https://github.com/AndySakov/omnimarket) | Rust. The backend a Solana-first trading terminal would need on EVM chains. Every input is recorded so any run replays exactly. | Milestone 1 |
+| [Delicious Homes](https://delicioushomes.co.ke) | Client site. Website and booking system for a furnished-apartment business in Nairobi, on Cloudflare Workers and D1. | Live |
+| [nestjs-neogma](https://www.npmjs.com/package/nestjs-neogma) | A NestJS module for the Neogma graph ORM. | Published on npm |
+| [neogma #89](https://github.com/themetalfleece/neogma/pull/89) | Temporary-database support for neogma, a typed Neo4j ORM. | Merged, v1.13.0 |
 
-### Databases
+## Working set
 
-![Neo4j](https://img.shields.io/badge/Neo4j-%2300599C.svg?style=for-the-badge&logo=neo4j&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Apache Cassandra](https://img.shields.io/badge/Apache%20Cassandra-%234DE1FF.svg?style=for-the-badge&logo=apachecassandra&logoColor=white)
+TypeScript with Effect, NestJS, Scala (ZIO, Cats Effect), Postgres, Kafka, DynamoDB, AWS CDK. Rust and Go outside production.
 
-### Frontend Dev
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/nextjs-%23FEFFFF.svg?style=for-the-badge&logo=nextdotjs&logoColor=black) 
+## Experience
 
-### Mobile Dev
-![Flutter](https://img.shields.io/badge/flutter-%23326ce5.svg?style=for-the-badge&logo=flutter&logoColor=white)
+- **JobStash**, Founding Engineer, Platform, Data and Integrations. Jan 2023 – now
+- **Inverter Network**, Senior Backend Engineer, iTRY. Dec 2025 – May 2026
+- **Betty**, Rust R&D, e-commerce contract. 2022
+- **Freelance**, clients including Datasek Systems. 2020 – Mar 2024
 
-### Web Servers
+## Contact
 
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23E5E5E6.svg?style=for-the-badge&logo=apache&logoColor=red) 
-
-### Big Data
-
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-%23FF6C37.svg?style=for-the-badge&logo=apachespark&logoColor=white) ![Apache Flink](https://img.shields.io/badge/Apache%20Flink-%23E5E5E6.svg?style=for-the-badge&logo=apacheflink&logoColor=E63B74) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-%2392E8F9.svg?style=for-the-badge&logo=apachekafka&logoColor=black) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-%23E5E5E6.svg?style=for-the-badge&logo=rabbitmq&logoColor=F57512)
+[LinkedIn](https://www.linkedin.com/in/obafemiteminife) · [X](https://x.com/andysakov) · [Telegram](https://t.me/AndySakov1958)
